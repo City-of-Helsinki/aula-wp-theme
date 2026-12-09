@@ -14,7 +14,6 @@ ARG WP_PLUGIN_VERSION_WPO365_LOGIN=""
 ARG WP_PLUGIN_VERSION_WPO365_SAMESITE=""
 ARG WP_PLUGIN_VERSION_WP_MAIL_SMTP=""
 ARG WP_PLUGIN_VERSION_WP_SENTRY_INTEGRATION=""
-ARG WP_PLUGIN_VERSION_WP_SECURITY_AUDIT_LOG=""
 ARG WP_PLUGIN_VERSION_OPPI_SCHOOL_PICKER=""
 ARG WP_PLUGIN_VERSION_ACTIVITY_LOG=""
 ARG WP_PLUGIN_VERSION_SUPER_PWA=""
@@ -48,7 +47,6 @@ RUN composer config repositories.oppijaportaali vcs https://github.com/City-of-H
     composer require wpackagist-plugin/wpo365-samesite:$WP_PLUGIN_VERSION_WPO365_SAMESITE && \
     composer require wpackagist-plugin/wp-mail-smtp:$WP_PLUGIN_VERSION_WP_MAIL_SMTP && \
     composer require wpackagist-plugin/wp-sentry-integration:$WP_PLUGIN_VERSION_WP_SENTRY_INTEGRATION && \
-    composer require wpackagist-plugin/wp-security-audit-log:$WP_PLUGIN_VERSION_WP_SECURITY_AUDIT_LOG && \
     composer config repositories.wpo365-integrate vcs https://github.com/City-of-Helsinki/wordpress-helfi-plugin-wpo365-integrate && \
     composer require wpo365/wpo365-integrate && \
     rm -f /opt/app-root/src/.config/composer/auth.json
