@@ -5,7 +5,6 @@ COPY .user.ini wordfence-waf.php /opt/app-root/src/
 ARG MOUNT_SECRET="false"
 ARG COMPOSER_AUTH="{}"
 ARG WP_PLUGIN_VERSION_CONNECT_MATOMO=""
-ARG WP_PLUGIN_VERSION_POLYLANG=""
 ARG WP_PLUGIN_VERSION_POLYLANG_PRO=""
 ARG WP_PLUGIN_VERSION_WORDFENCE=""
 ARG WP_PLUGIN_VERSION_REMOVE_DASHBOARD_ACCESS=""
@@ -41,7 +40,6 @@ RUN composer config repositories.oppijaportaali vcs https://github.com/City-of-H
     composer config repositories.wpackagist composer https://wpackagist.org && \
     composer require wpackagist-plugin/wp-piwik:$WP_PLUGIN_VERSION_CONNECT_MATOMO && \
     composer require wpackagist-plugin/super-progressive-web-apps:$WP_PLUGIN_VERSION_SUPER_PWA && \
-    composer require wpackagist-plugin/polylang:$WP_PLUGIN_VERSION_POLYLANG && \
     composer require wpackagist-plugin/wordfence:$WP_PLUGIN_VERSION_WORDFENCE && \
     composer require wpackagist-plugin/remove-dashboard-access-for-non-admins:$WP_PLUGIN_VERSION_REMOVE_DASHBOARD_ACCESS && \
     composer require wpackagist-plugin/safe-svg:$WP_PLUGIN_VERSION_SAFE_SVG && \
